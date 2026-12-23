@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1a90a142-77d2-4c55-9011-000000000001",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "genre": "Pop",
+    "durationSec": 200,
+    "createdAt": "2026-12-23T10:00:00.000Z",
+    "updatedAt": "2026-12-23T10:00:00.000Z"
+  },
+  {
+    "id": "1a90a142-77d2-4c55-9011-000000000002",
+    "title": "Starboy",
+    "artist": "The Weeknd",
+    "genre": "Pop",
+    "durationSec": 230,
+    "createdAt": "2026-12-23T10:00:00.000Z",
+    "updatedAt": "2026-12-23T10:00:00.000Z"
+  },
+  {
+    "id": "1a90a142-77d2-4c55-9011-000000000003",
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "genre": "Hip-Hop",
+    "durationSec": 326,
+    "createdAt": "2026-12-23T10:00:00.000Z",
+    "updatedAt": "2026-12-23T10:00:00.000Z"
+  },
+  {
+    "id": "1a90a142-77d2-4c55-9011-000000000004",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "genre": "Pop",
+    "durationSec": 233,
+    "createdAt": "2026-12-23T10:00:00.000Z",
+    "updatedAt": "2026-12-23T10:00:00.000Z"
+  },
+  {
+    "id": "1a90a142-77d2-4c55-9011-000000000005",
+    "title": "Numb",
+    "artist": "Linkin Park",
+    "genre": "Rock",
+    "durationSec": 187,
+    "createdAt": "2026-12-23T10:00:00.000Z",
+    "updatedAt": "2026-12-23T10:00:00.000Z"
+  }
+]
