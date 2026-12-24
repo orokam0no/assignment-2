@@ -1,4 +1,5 @@
 const express = require('express');
+const songsRoutes = require('./routes/songs.routes');
 
 const app = express();
 
@@ -20,5 +21,7 @@ app.get('/', (req, res) => {
         ]
     });
 });
+
+app.use('/api/songs', songsRoutes);
 
 module.exports = app;
