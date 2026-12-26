@@ -1,8 +1,15 @@
 const express = require('express');
 const songsRoutes = require('./routes/songs.routes');
+const logger = require('./middleware/logger');
+
+const {
+    notFound,
+    errorHandler
+} = require('./middleware/errorHandler');
 
 const app = express();
 
+app.use(logger);
 app.use(express.json());
 
 app.get('/', (req, res) => {
@@ -23,5 +30,8 @@ app.get('/', (req, res) => {
 });
 
 app.use('/api/songs', songsRoutes);
+
+app.use(notFound);
+app.use(errorHandler);
 
 module.exports = app;
