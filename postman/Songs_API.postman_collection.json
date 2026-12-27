@@ -1,0 +1,118 @@
+{
+  "info": {
+    "name": "Songs API - Assignment 2",
+    "description": "Assylkhan Yessenbek, SE-2536, Variant 7",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "id",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "GET Student Information",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/"
+      }
+    },
+    {
+      "name": "GET All Songs",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/songs"
+      }
+    },
+    {
+      "name": "POST Create Song",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const data = pm.response.json();",
+              "const song = data.data || data.song || data;",
+              "if (song.id) pm.collectionVariables.set('id', song.id);"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\":\"Believer\",\"artist\":\"Imagine Dragons\",\"genre\":\"Rock\",\"durationSec\":204}"
+        },
+        "url": "{{baseUrl}}/api/songs"
+      }
+    },
+    {
+      "name": "GET Song by ID",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/songs/{{id}}"
+      }
+    },
+    {
+      "name": "PUT Replace Song",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\":\"Thunder\",\"artist\":\"Imagine Dragons\",\"genre\":\"Rock\",\"durationSec\":187}"
+        },
+        "url": "{{baseUrl}}/api/songs/{{id}}"
+      }
+    },
+    {
+      "name": "PATCH Update Song",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"genre\":\"Pop\"}"
+        },
+        "url": "{{baseUrl}}/api/songs/{{id}}"
+      }
+    },
+    {
+      "name": "DELETE Song",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/songs/{{id}}"
+      }
+    },
+    {
+      "name": "GET Not Found",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/songs/123"
+      }
+    }
+  ]
+}
